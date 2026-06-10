@@ -1,0 +1,50 @@
+# TRON1 Configuration File
+
+assistant:
+  name: TRON1
+  version: 0.1.0
+  language: en
+  debug: false
+
+# Feature toggles
+features:
+  voice_input: false          # Enable voice input
+  voice_output: false         # Enable voice output
+  smart_home: false           # Enable smart home integration
+  weather: true               # Enable weather skill
+  calendar: true              # Enable calendar skill
+  system_info: true           # Enable system info skill
+
+# API Keys and endpoints
+api:
+  weather_api_key: null
+  weather_api_endpoint: "https://api.openweathermap.org/data/2.5/weather"
+  calendar_api_key: null
+  calendar_api_endpoint: null
+
+# Logging configuration
+logging:
+  level: INFO
+  log_file: "logs/tron1.log"
+  max_file_size: "500MB"
+  retention_days: 7
+
+# Smart home configuration
+smart_home:
+  enabled: false
+  mqtt_broker: "localhost"
+  mqtt_port: 1883
+  devices: []
+
+# NLP Configuration
+nlu:
+  language: en
+  confidence_threshold: 0.6
+  max_results: 5
+
+# GUI Configuration
+gui:
+  theme: dark
+  window_width: 1200
+  window_height: 700
+  font_size: 11
